@@ -1,3 +1,7 @@
+[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.24744994-blue)](https://doi.org/10.5281/zenodo.24744994)
+[![Latest release](https://img.shields.io/github/v/release/BSC-ES/SNES?label=Latest%20release)](https://github.com/BSC-ES/SNES/releases)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+
 # SNES
 
 ## About
